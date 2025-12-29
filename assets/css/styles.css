@@ -1,0 +1,73 @@
+@import url("https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap");
+
+:root {
+  --primry-color: rgb(143, 123, 13);
+  --primary-color-darker: rgb(41, 35, 3);
+}
+
+* {
+  outline: 0;
+  box-sizing: border-box;
+}
+
+body {
+  padding: 0;
+  margin: 0;
+  background-color: var(--primry-color);
+  font-family: "Josefin Sans", sans-serif;
+  font-size: 1.3em;
+  line-height: 1.5em;
+}
+
+.container {
+  max-width: 640px;
+  margin: 50px auto;
+  background-color: rgb(202, 200, 197);
+  padding: 20px;
+  margin-bottom: 10px;
+  border-radius: 20px;
+}
+
+form input,
+form label,
+form button {
+  width: 100%;
+  display: block;
+}
+
+form input {
+  font-size: 24px;
+  height: 50px;
+  padding: 0 20px;
+}
+
+form input:focus {
+  outline-color: 1px solid var(--primry-color);
+}
+
+form button {
+  color: aliceblue;
+  background: var(--primry-color);
+  border: none;
+  font-size: 18px;
+  font-weight: 700;
+  height: 50px;
+  cursor: pointer;
+  margin-top: 30px;
+}
+
+form button:hover {
+  background: var(--primary-color-darker);
+}
+
+form button:active {
+  background: rgb(255, 213, 0);
+}
+
+.relogio {
+  font-size: 3em;
+}
+
+.pausado {
+  color: red;
+}
